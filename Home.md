@@ -19,4 +19,10 @@ It is a simple target practice text based game. The user will have the option to
 weapons: handgun, shotgun, and rifle. Once the user chooses the weapon, 5 targets will be created as
 well. The main purpose of this game is the user has to shoot at all 5 targets in order to win. Each
 weapon will have a set amount of ammunition to shoot at the targets. Each weapon also have different
-accuracies which will affect the outcome when shooting the gun. 
+accuracies which will affect the outcome when shooting the gun.  
+
+***
+
+Escape the Dungeon:  
+
+This game requires, the user to take 10 steps toward the exit. For every step the user takes, there is a random probability that an enemy will spawn and attack the player. If that does happen, a battle will ensue and the user will have the opportunity to choose from 3 weapons: pistol, shotgun, and rifle. Each weapon has different accuracies and different attack power. The user has 20 health points, and the enemy has a total of 5 health points. The user must survive each encounter and make it to the exit of the cave in order to win the game. For every enemy killed, the user has the opportunity to pick up power-up, such as: extra ammunition or a health pack. 
