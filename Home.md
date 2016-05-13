@@ -25,4 +25,10 @@ accuracies which will affect the outcome when shooting the gun.
 
 Escape the Dungeon:  
 
-This game requires, the user to take 10 steps toward the exit. For every step the user takes, there is a random probability that an enemy will spawn and attack the player. If that does happen, a battle will ensue and the user will have the opportunity to choose from 3 weapons: pistol, shotgun, and rifle. Each weapon has different accuracies and different attack power. The user has 20 health points, and the enemy has a total of 5 health points. The user must survive each encounter and make it to the exit of the cave in order to win the game. For every enemy killed, the user has the opportunity to pick up power-up, such as: extra ammunition or a health pack. 
+This game requires, the user to take 10 steps toward the exit. For every step the user takes, there is a random probability that an enemy will spawn and attack the player. If that does happen, a battle will ensue and the user will have the opportunity to choose from 3 weapons: pistol, shotgun, and rifle. Each weapon has different accuracies and different attack power. The user has 20 health points, and the enemy has a total of 5 health points. The user must survive each encounter and make it to the exit of the cave in order to win the game. For every enemy killed, the user has the opportunity to pick up power-up, such as: extra ammunition or a health pack.
+
+***
+
+Final Group Project:  
+
+This is a group project created for the final, it consists of a "spy" looking for a briefcase inside a building. There are "ninjas" scattered around the map looking for the spy and kill him. This will be a java based text game, with a 9 X 9 grid. There will be power-ups scattered throughout the game. The briefcase is located inside a room and the "spy" has to acquire it in order to win the game. 
