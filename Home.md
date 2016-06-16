@@ -29,6 +29,6 @@ This game requires, the user to take 10 steps toward the exit. For every step th
 
 ***
 
-Final Group Project:  
+Infiltration:  
 
-This is a group project created for the final, it consists of a "spy" looking for a briefcase inside a building. There are "ninjas" scattered around the map looking for the spy and kill him. This will be a java based text game, with a 9 X 9 grid. There will be power-ups scattered throughout the game. The briefcase is located inside a room and the "spy" has to acquire it in order to win the game. 
+This is a group project created for the final, it consists of a "spy" looking for a briefcase inside a building. There are "ninjas" scattered around the map looking for the spy trying to kill him. This will be a java based text game, with a 9 by 9 grid. There will be power-ups scattered throughout the game. The briefcase is located inside a room and the "spy" has to acquire it in order to win the game. The various power-ups include: invincibility, extra ammunition, and a way to see where the briefcase is located on the map
